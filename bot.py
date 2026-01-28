@@ -628,14 +628,11 @@ async def on_message(message):
     
     await bot.process_commands(message)
 
-# ========================================
-# INICIAR O BOT
-# ========================================
+import os
 
-# Substitua 'SEU_TOKEN_AQUI' pelo token do seu bot
-TOKEN = 'SEU_TOKEN_AQUI'
+TOKEN = os.getenv("DISCORD_TOKEN")
 
 if __name__ == '__main__':
     print("🚀 Iniciando bot de vendas...")
-    print("⚠️ Lembre-se de substituir 'SEU_TOKEN_AQUI' pelo token real do bot!")
     bot.run(TOKEN)
+
